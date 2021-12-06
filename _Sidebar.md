@@ -2,7 +2,7 @@
 
 > <details open><summary>instructions</summary>
 >
-> nbsp;nbsp; [[ModMdo]]
+> [[ModMdo]]
 >
 > </details>
 >
