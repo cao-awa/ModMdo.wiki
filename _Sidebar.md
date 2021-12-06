@@ -1,12 +1,21 @@
 # [[Home]]
 
- <details><summary>what work of ModMdo</summary>
- [[works]]
+> <details><summary>instructions</summary>
+>
+> [[ModMdo]]
+>
+> </details>
+>
+> <details><summary>what work of ModMdo</summary>
+> [[TOC]]
+>
+>> <details><summary>...</summary>
+>> [[TOC2]]
+>> </details>
+> </details>
+>
 
- <details><summary>instructions</summary>
- [[TOC2]]
- </details>
- </details>
+
 
 
 
