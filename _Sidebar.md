@@ -1,6 +1,6 @@
 # [[Home]]
 
-> <details><summary>instructions</summary>
+> <details open><summary>instructions</summary>
 >
 > [[ModMdo]]
 >
