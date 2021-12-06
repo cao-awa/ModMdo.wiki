@@ -1,7 +1,7 @@
-# ModMdo
+# [[ModMdo]]
 
-> <details><summary>instructions</summary>
-> [[TOC]]
+> <details><summary>what work of ModMdo</summary>
+> [[works]]
 >
 >> <details><summary>instructions</summary>
 >> [[TOC2]]
