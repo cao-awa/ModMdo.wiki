@@ -1,4 +1,4 @@
-# [[ModMdo]]
+# [[Home]]
 
 > <details><summary>what work of ModMdo</summary>
 > [[works]]
