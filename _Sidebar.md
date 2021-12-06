@@ -1,24 +1,17 @@
 # [[Home]]
 
-> <details open><summary>instructions</summary>
+> <details><summary>中文帮助</summary>
 >
-> [[ModMdo]]
 >
 > </details>
 >
-> <details><summary>what work of ModMdo</summary>
-> [[TOC]]
+
+> <details><summary>english help</summary>
+> 
+>> <details open><summary>instructions</summary>[[ModMdo]]</details>
+>> <details><summary>what work of ModMdo</summary>[[ModMdoWorks]]</details>
+>> <details><summary>how to use</summary>[[ModMdoUse]]</details>
+>> 
+>> 
 >
->> <details><summary>...</summary>
->> [[TOC2]]
->> </details>
 > </details>
->
-
-
-
-
-
-
-
-
