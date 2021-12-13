@@ -102,4 +102,9 @@ server use local check, public key not be useful\
 public key only used in spawn token
 
 end this, next is...
-## nothing now
+## enableDeadMessage
+default enabled
+
+if enable, when player dead will check player profile and send dead message
+will send position, dimension, only that
+
