@@ -1,5 +1,13 @@
 # 介绍
 这是ModMdo的介绍页面
+## 注意
+ModMdo现在是一个实验性mod, 非常不稳定\
+如果你试着用用的话\
+请一定在每次安装新版本前备份好你的存档
+
+如果发生了任何问题 \
+一定要来发issue, 注明ModMdo版本、Fabric版本, 还有一些你觉得重要的东西
+我们会解决它的(可能吧)
 ## 安装
 ModMdo需要Fabric Loader和Fabric API
 最好是使用最新的Fabric Loader和Fabric API
