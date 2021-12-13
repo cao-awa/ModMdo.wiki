@@ -18,7 +18,7 @@ ModMdo需要Fabric Loader和Fabric API
 ## 都做了什么
 我们用Fabric修改了Minecraft
 
-这个mod可能和其他mod有一些不兼容
+这个mod可能和其他mod有一些不兼容\
 (因为在mixin用了 ``` @Overwrite ``` )\
 如果可以的话，我们会尽全力去做兼容的
 
