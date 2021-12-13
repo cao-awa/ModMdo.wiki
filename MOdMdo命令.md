@@ -1,0 +1,105 @@
+# 配置命令
+使用 ``` /modmdo ``` 来配置命令
+
+## enableHere
+默认开启
+
+## enableSecureEnchant
+默认开启
+
+如果开启, 将会使用SecureRandom来附魔\
+可以防止随机种子操控(附魔操控)\
+防止例如 [ClientCommands](https://github.com/Earthcomputer/clientcommands) 或其他mod
+
+这会在对附魔影响不大的情况下防止控制\
+(如果你正常地附魔)
+
+SecureEnchant在迭代附魔时使用SecureRandom\
+将会替换随机种子
+
+所以如果你使用SecureEnchant, 那么你会失去麻将的恩惠
+
+## enableRejectReconnect
+默认开启
+
+如果开启, 将会拒绝重新连接\
+有一个玩家在游戏里时, 则不能再加入一个相同的玩家
+
+这个选项会直接取消连接\
+不会去发送取消连接的数据包\
+所以说再也没有挂b能把你顶下去了
+
+## enableEncryptionToken
+默认关闭
+
+这个选项会生成一个128位的随机字节\
+然后用AES256算法进行加密
+
+加密的结果将被用于玩家加入游戏的校验
+
+如果客户端没有发送相同的数据
+那么这个客户端将被断开连接
+
+如果客户端安装了MOdMdo, ModMdo会自动发送数据
+但是需要手动配置服务器IP、token以及登入方式
+
+这里有一个示例(客户端侧)
+```
+/**
+ * this file is database file of "ModMdo"
+ * not configs only
+ * so this file maybe get large and large
+ * but usually, it will smaller than 1MB
+ * 
+ */
+{
+    "configs": [
+        {
+            "encryption_token": {
+                "listTag": false,
+                "value": "enable"
+            }
+        },
+        {
+            "token_by_encryption": {
+                "listTag": false,
+                "value": {
+                    "client": {
+                        "minecraft.xxx.com/127.0.0.1:25565": {
+                            "token": "ufpDo2mRyCrU9WPlhvyWmCZ/6fUTl3FwsWnwjPs9HNoicSP3mRsID58bS4c8wFg6e4PjgNYnk4diKJK/GGOJKJBU4r6nL9Hapd4rPEG44huzOmV1vgOh/wTCS8dFTl1ixxvI0UEghxapzJH3uwcAYbjrMz8d0Om1Jkq9577D66qpBHnuSlWoprPYJG6TiU2d//BNQzi4JskhJMRqUCc2zp2JQxj4sauPQarx6i4pGwF/K3JWJBFI5pz4/d+CfCF2EuTb2z18xRcDAVj+aoS9q7pUsKwcBCK60GcPxxFsELqUlrD413nBvTyK8JZNs8oVHtPnnP9opMvm1kewNA2ro/vLXPOBN+y3hQmppCnWwPrhzAJPfhgBdrqrD64oLClgN3FuLB/IW6eLrlvbIl2l1I3Wo5Mmr+OT0QdXwh0AOc4HYVrvT0goI6f8OeHmM9kjaYL8zYlc0iCwXUKIOIaF6g==",
+                            "login_type": "default"
+                        },
+                        "backup_minecraft.xxx.com/111.111.111.111:25565": {
+                            "token": "ufpDo2mRyCrU9WPlhvyWmCZ/6fUTl3FwsWnwjPs9HNoicSP3mRsID58bS4c8wFg6e4PjgNYnk4diKJK/GGOJKJBU4r6nL9Hapd4rPEG44huzOmV1vgOh/wTCS8dFTl1ixxvI0UEghxapzJH3uwcAYbjrMz8d0Om1Jkq9577D66qpBHnuSlWoprPYJG6TiU2d//BNQzi4JskhJMRqUCc2zp2JQxj4sauPQarx6i4pGwF/K3JWJBFI5pz4/d+CfCF2EuTb2z18xRcDAVj+aoS9q7pUsKwcBCK60GcPxxFsELqUlrD413nBvTyK8JZNs8oVHtPnnP9opMvm1kewNA2ro/vLXPOBN+y3hQmppCnWwPrhzAJPfhgBdrqrD64oLClgN3FuLB/IW6eLrlvbIl2l1I3Wo5Mmr+OT0QdXwh0AOc4HYVrvT0goI6f8OeHmM9kjaYL8zYlc0iCwXUKIOIaF6g==",
+                            "login_type": "default"
+                        },
+                        "minecraft.server.com/123.123.123.123:25565": {
+                            "token": "OX1Bv4h6uhRKWbCnRJIBvf2zJuiLJbgN0Oz6UfuTr+P4861KmHaVltpK8UTFcXBY7Y4sTFnwFVnzhJlc8dxR93Ew+l1TxA6sxmq1g9ML/Cc/5LjU1gxVhhz8bzkSaEErO6CPcWEGr9WhvqIBOoVHhKaIHLaVzHunpUB3AiBvtuvAH/Z7p22zE7gK0rMNnJ/YYM1+4DXHZ4jB5/H/ASAeSkOJ3qe8gpkMkK8UfSr8+Ao+fb2p3m8AuMwQjkO6ZAMqomAuSncLJr5WVoI/9Mn3fc42S0dQ4/WXLxMc/cwXf+HDqr5YQHDpX13PNRuu5hH/tjjieBNmHT3fLCVZrufQ1dMIpPtUgMHQMlSalSBo3sxcZ7+OHK85QX2y7TBJDGRwrAhb4PS9aG8o/Yowtz3N9HnGNBYh4AAyW0lM5+hqJGQ3brg5YO1SXoMtBW37X8AoB4mpB0DIXeaf22Gh/5NzOw==",
+                            "login_type": "ops"
+                        }
+                    }
+                }
+            }
+        }
+    ],
+    "manifest": {
+        config: ""
+    }
+}
+```
+
+所有IP都是同一个服务器, 但是你看\
+default 和 ops 是不同的\
+所以你可以专门设置一个IP来使用op权限, 或者将default的token替换成ops的
+
+这个加密不会被成功解密
+
+如果想解密, 你需要尝试非常久
+如果你不知道有多久, [看这个](https://en.wikipedia.org/wiki/AES_Corporation)\
+谁想短时间破坏服务器的话, DDoS比这可好太多了
+
+服务器使用本地检查, 公钥没有用了
+公钥只在生成时使用到而已
+
+就到这里, 下一个是...
+## 啥也没有
