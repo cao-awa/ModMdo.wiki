@@ -19,6 +19,16 @@ will replace the random seed
 
 so if use SecureEnchant, you lost the favours of Mojang
 
+## enableRejectReconnect
+default enabled
+
+if enable, will reject reconnect\
+have a player in the game, then cannot join same player again
+
+this option will direct cancel connect\
+no send disconnect packet\
+so no hack can reconnect in
+
 ## enableEncryptionToken
 default disabled
 
@@ -90,16 +100,6 @@ who want to destroy server in a short time, DDoS is better than this
 
 server use local check, public key not be useful\
 public key only used in spawn token
-
-but it have a malpractice, it check need player joined game\
-although no verified player cannot get chunk data and other data\
-but hack can use your UUID to copy a you account\
-so you will be offline when hack login
-
-we only can resist hack active in server\
-and let hack offline
-
-ModMdo are under study minecraft source, to make a beforehand check
 
 end this, next is...
 ## nothing now
