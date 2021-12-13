@@ -105,6 +105,6 @@ end this, next is...
 ## enableDeadMessage
 default enabled
 
-if enable, when player dead will check player profile and send dead message
+if enable, when player dead will check player profile and send dead message\
 will send position, dimension, only that
 
