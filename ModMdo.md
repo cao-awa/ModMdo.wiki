@@ -10,8 +10,8 @@ download in releases, view in md file too
 ## what we do
 we modified Minecraft, used Fabric
 
-this mod maybe incompatible to other mods
-(because we used ``` @Overwrite ``` in mixins)
+this mod maybe incompatible to other mods\
+(because we used ``` @Overwrite ``` in mixins)\
 but we will do best compatible if we can
 
 if you want to get more details, in [[details]]
