@@ -6,10 +6,10 @@ ModMdo现在是一个实验性mod, 非常不稳定\
 请一定在每次安装新版本前备份好你的存档
 
 如果发生了任何问题 \
-一定要来发issue, 注明ModMdo版本、Fabric版本, 还有一些你觉得重要的东西
+一定要来发issue, 注明ModMdo版本、Fabric版本, 还有一些你觉得重要的东西\
 我们会解决它的(可能吧)
 ## 安装
-ModMdo需要Fabric Loader和Fabric API
+ModMdo需要Fabric Loader和Fabric API\
 最好是使用最新的Fabric Loader和Fabric API
 
 你可以在版本分支的md文件里面查看最低版本需求
