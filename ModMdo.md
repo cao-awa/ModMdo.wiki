@@ -1,5 +1,13 @@
 # introduction
 this is a introduction of ModMdo
+## notes
+ModMdo are experimental now, it not stable\
+if you want to try use\
+please backup your world when you install new release version
+
+if what problems is happened \
+please send issue, note the ModMdo version, fabric version, and other
+we will solve it(maybe)
 ## install
 ModMdo need Fabric Loader and Fabric API
 better to be the latest Fabric Loader and Fabric API version
