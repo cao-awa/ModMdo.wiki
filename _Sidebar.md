@@ -1,3 +1,0 @@
-[[Home]]
-* [[ModMdo]]\
-[[ModMdo command]]
