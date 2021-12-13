@@ -1,8 +1,105 @@
+# config commands
+use ``` /modmdo ``` to config ModMdo
 
+## enableHere
+default enabled
 
-/modmdo enableHere
+## enableSecureEnchant
+default enabled
 
-enableSecureEnchant
-if enable, will use SecureRandom to enchant
-can prevent manipulation of random seeds(in enchant)
-prevent like (ClientCommands)[https://github.com/Earthcomputer/clientcommands] or other mod
+if enable, will use SecureRandom to enchant\
+can prevent random seeds control(in enchant)\
+prevent like [ClientCommands](https://github.com/Earthcomputer/clientcommands) or other mod
+
+it will not be much enchant deviation when prevent control\
+(if your enchant in normally)
+
+SecureEnchant use SecureRandom in iteration enchanting\
+will replace the random seed
+
+so if use SecureEnchant, you lost the favours of Mojang
+
+## enableEncryptionToken
+default disabled
+
+this option will spwan 128 random bytes\
+and encryption by AES256
+
+the result will checked when player join game
+
+if client did not send a data identical this result\
+then this client will disconnected
+
+if client installed ModMdo, ModMdo will auto send data\
+but it need manual editing the server IP, and token, and login type
+
+here is a example(client side)
+```
+/**
+ * this file is database file of "ModMdo"
+ * not configs only
+ * so this file maybe get large and large
+ * but usually, it will smaller than 1MB
+ * 
+ */
+{
+    "configs": [
+        {
+            "encryption_token": {
+                "listTag": false,
+                "value": "enable"
+            }
+        },
+        {
+            "token_by_encryption": {
+                "listTag": false,
+                "value": {
+                    "client": {
+                        "minecraft.xxx.com/127.0.0.1:25565": {
+                            "token": "ufpDo2mRyCrU9WPlhvyWmCZ/6fUTl3FwsWnwjPs9HNoicSP3mRsID58bS4c8wFg6e4PjgNYnk4diKJK/GGOJKJBU4r6nL9Hapd4rPEG44huzOmV1vgOh/wTCS8dFTl1ixxvI0UEghxapzJH3uwcAYbjrMz8d0Om1Jkq9577D66qpBHnuSlWoprPYJG6TiU2d//BNQzi4JskhJMRqUCc2zp2JQxj4sauPQarx6i4pGwF/K3JWJBFI5pz4/d+CfCF2EuTb2z18xRcDAVj+aoS9q7pUsKwcBCK60GcPxxFsELqUlrD413nBvTyK8JZNs8oVHtPnnP9opMvm1kewNA2ro/vLXPOBN+y3hQmppCnWwPrhzAJPfhgBdrqrD64oLClgN3FuLB/IW6eLrlvbIl2l1I3Wo5Mmr+OT0QdXwh0AOc4HYVrvT0goI6f8OeHmM9kjaYL8zYlc0iCwXUKIOIaF6g==",
+                            "login_type": "default"
+                        },
+                        "backup_minecraft.xxx.com/111.111.111.111:25565": {
+                            "token": "ufpDo2mRyCrU9WPlhvyWmCZ/6fUTl3FwsWnwjPs9HNoicSP3mRsID58bS4c8wFg6e4PjgNYnk4diKJK/GGOJKJBU4r6nL9Hapd4rPEG44huzOmV1vgOh/wTCS8dFTl1ixxvI0UEghxapzJH3uwcAYbjrMz8d0Om1Jkq9577D66qpBHnuSlWoprPYJG6TiU2d//BNQzi4JskhJMRqUCc2zp2JQxj4sauPQarx6i4pGwF/K3JWJBFI5pz4/d+CfCF2EuTb2z18xRcDAVj+aoS9q7pUsKwcBCK60GcPxxFsELqUlrD413nBvTyK8JZNs8oVHtPnnP9opMvm1kewNA2ro/vLXPOBN+y3hQmppCnWwPrhzAJPfhgBdrqrD64oLClgN3FuLB/IW6eLrlvbIl2l1I3Wo5Mmr+OT0QdXwh0AOc4HYVrvT0goI6f8OeHmM9kjaYL8zYlc0iCwXUKIOIaF6g==",
+                            "login_type": "default"
+                        },
+                        "minecraft.server.com/123.123.123.123:25565": {
+                            "token": "OX1Bv4h6uhRKWbCnRJIBvf2zJuiLJbgN0Oz6UfuTr+P4861KmHaVltpK8UTFcXBY7Y4sTFnwFVnzhJlc8dxR93Ew+l1TxA6sxmq1g9ML/Cc/5LjU1gxVhhz8bzkSaEErO6CPcWEGr9WhvqIBOoVHhKaIHLaVzHunpUB3AiBvtuvAH/Z7p22zE7gK0rMNnJ/YYM1+4DXHZ4jB5/H/ASAeSkOJ3qe8gpkMkK8UfSr8+Ao+fb2p3m8AuMwQjkO6ZAMqomAuSncLJr5WVoI/9Mn3fc42S0dQ4/WXLxMc/cwXf+HDqr5YQHDpX13PNRuu5hH/tjjieBNmHT3fLCVZrufQ1dMIpPtUgMHQMlSalSBo3sxcZ7+OHK85QX2y7TBJDGRwrAhb4PS9aG8o/Yowtz3N9HnGNBYh4AAyW0lM5+hqJGQ3brg5YO1SXoMtBW37X8AoB4mpB0DIXeaf22Gh/5NzOw==",
+                            "login_type": "ops"
+                        }
+                    }
+                }
+            }
+        }
+    ],
+    "manifest": {
+        config: ""
+    }
+}
+```
+
+all IP address are the same server, but you see\
+default and ops is different\
+so you can set a IP to use op, or replace default token to ops token\
+
+this encryption will not be decryption
+
+if want to decryption, need to try lots time\
+if you do not know how long, [see this](https://en.wikipedia.org/wiki/AES_Corporation)\
+who want to destroy server in a short time, DDoS is better than this
+
+server use local check, public key not be useful\
+public key only used in spawn token
+
+but it have a malpractice, it check need player joined game\
+although no verified player cannot get chunk data and other data\
+but hack can use your UUID to copy a you account\
+so you will be offline when hack login
+
+we only can resist hack active in server\
+and let hack offline
+
+ModMdo are under study minecraft source, to make a beforehand check
+
+end this, next is...
+## nothing now
