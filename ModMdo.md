@@ -6,7 +6,7 @@ if you want to try use\
 please backup your world when you install new release version
 
 if what problems is happened \
-please send issue, note the ModMdo version, fabric version, and other
+please send issue, note the ModMdo version, fabric version, and other\
 we will solve it(maybe)
 ## install
 ModMdo need Fabric Loader and Fabric API
