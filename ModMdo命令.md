@@ -27,7 +27,7 @@ SecureEnchant在迭代附魔时使用SecureRandom\
 
 这个选项会直接取消连接\
 不会去发送取消连接的数据包\
-所以说再也没有挂b能把你顶下去了
+所以说再也没有人能把你顶下去了
 
 ## enableEncryptionToken
 默认关闭
