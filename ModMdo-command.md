@@ -90,7 +90,10 @@ here is a example(client side)
 
 all IP address are the same server, but you see\
 default and ops is different\
-so you can set a IP to use op, or replace default token to ops token\
+so you can set a IP to use op\
+
+or replace default token to ops token\
+(and replace the ``` default ``` to ``` ops ```)
 
 this encryption will not be decryption
 
