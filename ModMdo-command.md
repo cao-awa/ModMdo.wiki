@@ -27,7 +27,7 @@ have a player in the game, then cannot join same player again
 
 this option will direct cancel connect\
 no send disconnect packet\
-so no hack can reconnect in
+so no anyone can reconnect to server with your account
 
 ## enableEncryptionToken
 default disabled
