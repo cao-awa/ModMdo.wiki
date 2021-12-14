@@ -41,9 +41,9 @@ if client did not send a data identical this result\
 then this client will disconnected
 
 if client installed ModMdo, ModMdo will auto send data\
-but it need manual editing the server IP, and token, and login type
+but need set token in "edit server info" screen
 
-here is a example(client side)
+here is a token config example(client side)
 ```
 /**
  * this file is database file of "ModMdo"
