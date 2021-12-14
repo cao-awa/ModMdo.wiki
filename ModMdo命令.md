@@ -99,7 +99,7 @@ default 和 ops 是不同的\
 这个加密不会被成功解密
 
 如果想解密, 你需要尝试非常久
-如果你不知道有多久, [看这个](https://en.wikipedia.org/wiki/AES_Corporation)\
+如果你不知道有多久, [看这个](https://zh.wikipedia.org/wiki/%E9%AB%98%E7%BA%A7%E5%8A%A0%E5%AF%86%E6%A0%87%E5%87%86)\
 谁想短时间破坏服务器的话, DDoS比这可好太多了
 
 服务器使用本地检查, 公钥没有用了
