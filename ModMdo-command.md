@@ -33,7 +33,8 @@ so no hack can reconnect in
 default disabled
 
 this option will spwan 128 random bytes\
-and encryption by AES256
+and encryption by AES256\
+(AES256 public key also is random spawn)
 
 the result will checked when player join game
 
