@@ -40,7 +40,7 @@ SecureEnchant在迭代附魔时使用SecureRandom\
 如果客户端没有发送相同的数据
 那么这个客户端将被断开连接
 
-如果客户端安装了MOdMdo, ModMdo会自动发送数据
+如果客户端安装了ModMdo, ModMdo会自动发送数据
 但是需要手动配置服务器IP、token以及登入方式
 
 这里有一个示例(客户端侧)
@@ -90,7 +90,10 @@ SecureEnchant在迭代附魔时使用SecureRandom\
 
 所有IP都是同一个服务器, 但是你看\
 default 和 ops 是不同的\
-所以你可以专门设置一个IP来使用op权限, 或者将default的token替换成ops的
+所以你可以专门设置一个IP来使用op权限\
+
+ 或者将default的token替换成ops的\
+(同时也要把``` default ``` 换成 ``` ops ```)
 
 这个加密不会被成功解密
 
