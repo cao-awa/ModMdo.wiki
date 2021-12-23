@@ -126,7 +126,7 @@ default 和 ops 是不同的\
 ## itemDespawnTicks
 默认6000ticks(Vanilla)
 
-> ModMdo认为这属于作弊/超原版范畴
+> ModMdo认为这属于作弊/超原版范畴\
 > 在禁止作弊或原版向的游戏中建议不要修改
 
 这个选项可以设置清除掉落物需要的游戏刻\
