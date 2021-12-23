@@ -121,7 +121,7 @@ will send position, dimension, only that
 ## itemDespawnTicks
 default 6000ticks(Vanilla)
 
-> ModMdo consider this is cheat or hyper Vanilla category
+> ModMdo consider this is cheat or hyper Vanilla category\
 > recommended not to modify in no cheating game
 
 this option can set remove dropped items after how many ticks\
