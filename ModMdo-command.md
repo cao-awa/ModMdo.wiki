@@ -115,11 +115,11 @@ will send position, dimension, only that
 ## itemDespawnTicks
 default 6000ticks(Vanilla)
 
-this option can set remove dropped items after how many ticks
+this option can set remove dropped items after how many ticks\
 in Vanilla Minecraft. it is 6000ticks, is 5 minutes
 
-you can modify to more time or less time for remove items
+you can modify to more time or less time for remove items\
 maybe this function can make a funny game challenge?
 
-use ``` /modmdo itemDespawnTicks become <ticks> ``` to modify despawn time
+use ``` /modmdo itemDespawnTicks become <ticks> ``` to modify despawn time\
 use ``` /modmdo itemDespawnTicks original ``` reset despawn time to Vanilla value
