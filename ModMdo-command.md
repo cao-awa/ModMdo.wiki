@@ -116,7 +116,7 @@ will send position, dimension, only that
 default 6000ticks(Vanilla)
 
 this option can set remove dropped items after how many ticks\
-in Vanilla Minecraft. it is 6000ticks, is 5 minutes
+in Vanilla Minecraft, it is 6000ticks, is 5 minutes
 
 you can modify to more time or less time for remove items\
 maybe this function can make a funny game challenge?
