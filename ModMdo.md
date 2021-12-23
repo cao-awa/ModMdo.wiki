@@ -1,5 +1,8 @@
 # introduction
 this is a introduction of ModMdo
+
+this wiki is for the latest ModMdo version
+
 ## notes
 ModMdo are experimental now, it not stable\
 if you want to try use\
