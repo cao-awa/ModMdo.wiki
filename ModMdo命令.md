@@ -4,8 +4,12 @@
 ## enableHere
 默认开启
 
+> ModMdo认为这不属于作弊/超原版范畴
+
 ## enableSecureEnchant
 默认开启
+
+> ModMdo认为这不属于作弊/超原版范畴
 
 如果开启, 将会使用SecureRandom来附魔\
 可以防止随机种子操控(附魔操控)\
@@ -22,6 +26,9 @@ SecureEnchant在迭代附魔时使用SecureRandom\
 ## enableRejectReconnect
 默认开启
 
+
+> ModMdo认为这不属于作弊/超原版范畴
+
 如果开启, 将会拒绝重新连接\
 有一个玩家在游戏里时, 则不能再加入一个相同的玩家
 
@@ -31,6 +38,8 @@ SecureEnchant在迭代附魔时使用SecureRandom\
 
 ## enableEncryptionToken
 默认关闭
+
+> ModMdo认为这不属于作弊/超原版范畴
 
 这个选项会生成一个128位的随机字节\
 然后用AES256算法进行加密\
@@ -109,11 +118,16 @@ default 和 ops 是不同的\
 ## enableDeadMessage
 默认开启
 
+> ModMdo认为这不属于作弊/超原版范畴
+
 如果开启, 玩家死亡时将会检查玩家设定然后发送死亡反馈\
 会发送当时的坐标、维度, 仅此而已
 
 ## itemDespawnTicks
 默认6000ticks(Vanilla)
+
+> ModMdo认为这属于作弊/超原版范畴
+> 在禁止作弊或原版向的游戏中建议不要修改
 
 这个选项可以设置清除掉落物需要的游戏刻\
 在Vanilla Minecraft中, 它被设为6000游戏刻, 也就是5分钟
