@@ -4,8 +4,12 @@ use ``` /modmdo ``` to config ModMdo
 ## enableHere
 default enabled
 
+> ModMdo consider this is not cheat or hyper Vanilla category
+
 ## enableSecureEnchant
 default enabled
+
+> ModMdo consider this is not cheat or hyper Vanilla category
 
 if enable, will use SecureRandom to enchant\
 can prevent random seeds control(in enchant)\
@@ -31,6 +35,8 @@ so no anyone can reconnect to server with your account
 
 ## enableEncryptionToken
 default disabled
+
+> ModMdo consider this is not cheat or hyper Vanilla category
 
 this option will spwan 128 random bytes\
 and encryption by AES256\
@@ -114,6 +120,9 @@ will send position, dimension, only that
 
 ## itemDespawnTicks
 default 6000ticks(Vanilla)
+
+> ModMdo consider this is cheat or hyper Vanilla category
+> recommended not to modify in no cheating game
 
 this option can set remove dropped items after how many ticks\
 in Vanilla Minecraft, it is 6000ticks, is 5 minutes
