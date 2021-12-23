@@ -111,3 +111,15 @@ default 和 ops 是不同的\
 
 如果开启, 玩家死亡时将会检查玩家设定然后发送死亡反馈\
 会发送当时的坐标、维度, 仅此而已
+
+## itemDespawnTicks
+默认6000ticks(Vanilla)
+
+这个选项可以设置清除掉落物需要的游戏刻\
+在Vanilla Minecraft中, 它被设为6000游戏刻, 也就是5分钟
+
+你可以修改成更多或者更少时间来清除掉落物\
+也许这个功能可以做一些有趣的挑战?
+
+使用 ``` /modmdo itemDespawnTicks become <ticks> ``` 来修改清除时间\
+使用 ``` /modmdo itemDespawnTicks original ``` 恢复正常值
