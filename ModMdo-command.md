@@ -122,7 +122,7 @@ will send position, dimension, only that
 default 6000ticks(Vanilla)
 
 > ModMdo consider this is cheat or hyper Vanilla category\
-> recommended not to modify in no cheating game
+> recommended not to modify in no cheating game or Vanilla game
 
 this option can set remove dropped items after how many ticks\
 in Vanilla Minecraft, it is 6000ticks, is 5 minutes
