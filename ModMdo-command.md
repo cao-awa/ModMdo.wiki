@@ -134,4 +134,33 @@ maybe this function can make a funny game challenge?
 use ``` /modmdo itemDespawnTicks become <ticks> ``` to modify remove time\
 use ``` /modmdo itemDespawnTicks original ``` reset remove time to Vanilla value
 
-## 
+## tickingEntities
+default enabled(Vanilla)
+
+> no determined entry\
+> ModMdo consider this maybe is cheat or hyper Vanilla category\
+> recommended not to modify in no cheating game or Vanilla game
+
+this option can set tick entities or not
+
+if enabled, will tick entities, is Vanilla option\
+if disabled, will not tick entities
+
+disable maybe significantly reduced MSPT\
+it is applicable urgent reduce lag when excessive entities cause server overload
+
+## tickingGame
+default enabled(Vanilla)
+
+> no determined entry\
+> ModMdo consider this maybe is cheat or hyper Vanilla category\
+> recommended not to modify in no cheating game or Vanilla game
+
+this option can set tick game or 
+
+if enabled, game will function properly, is Vanilla option\
+if disabled, game will stop game calculation, and will not accept new connect
+
+so this only have command, it will be reset when you disabled\
+we do not know what this use is, if useless, maybe delete it after few version\
+(maybe just make to funny)
