@@ -1,12 +1,12 @@
 # 配置命令
 使用 ``` /modmdo ``` 来配置命令
 
-## enableHere
+## here
 默认开启
 
 > ModMdo认为这不属于作弊/超原版范畴
 
-## enableSecureEnchant
+## secureEnchant
 默认开启
 
 > ModMdo认为这不属于作弊/超原版范畴
@@ -23,7 +23,7 @@ SecureEnchant在迭代附魔时使用SecureRandom\
 
 所以如果你使用SecureEnchant, 那么你会失去麻将的恩惠
 
-## enableRejectReconnect
+## rejectReconnect
 默认开启
 
 
@@ -36,7 +36,7 @@ SecureEnchant在迭代附魔时使用SecureRandom\
 不会去发送取消连接的数据包\
 所以说再也没有人能把你顶下去了
 
-## enableEncryptionToken
+## encryptionToken
 默认关闭
 
 > ModMdo认为这不属于作弊/超原版范畴
@@ -115,7 +115,7 @@ default 和 ops 是不同的\
 公钥只在生成时使用到而已
 
 就到这里, 下一个是...
-## enableDeadMessage
+## deadMessage
 默认开启
 
 > ModMdo认为这不属于作弊/超原版范畴
@@ -137,3 +137,35 @@ default 和 ops 是不同的\
 
 使用 ``` /modmdo itemDespawnTicks become <ticks> ``` 来修改清除时间\
 使用 ``` /modmdo itemDespawnTicks original ``` 恢复正常值
+
+## tickingEntities
+默认启用(Vanilla)
+
+> 待确定条目
+> ModMdo认为这可能属于作弊/超原版范畴\
+> 在禁止作弊或原版向的游戏中建议不要修改
+
+这个选项可以设置是否把实体任务加入游戏刻中
+
+当启用时, 将会正常计算实体, 和原版没有任何区别\
+当禁用时, 游戏刻将不再会计算实体
+
+禁用可能大幅度降低MSPT\
+适用于实体过量卡服时紧急缓解卡顿
+
+## tickingGame
+默认启用(Vanilla)
+
+> 待确定条目
+> ModMdo认为这可能属于作弊/超原版范畴\
+> 在禁止作弊或原版向的游戏中建议不要修改
+
+这个选项可以设置是否进行游戏刻
+
+当启用时, 游戏将会正常运作, 和原版没有区别
+当禁用时, 游戏将不会进行任何计算, 也不会再同意新的连接
+
+因此暂时只是有命令, 实际上一禁用就会恢复启用状态
+目前还不知道禁用有什么用, 如果没有用的话可能几个版本就会删了
+
+
