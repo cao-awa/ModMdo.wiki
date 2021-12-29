@@ -1,12 +1,12 @@
 # config commands
 use ``` /modmdo ``` to config ModMdo
 
-## enableHere
+## here
 default enabled
 
 > ModMdo consider this is not cheat or hyper Vanilla category
 
-## enableSecureEnchant
+## secureEnchant
 default enabled
 
 > ModMdo consider this is not cheat or hyper Vanilla category
@@ -23,7 +23,7 @@ will replace the random seed
 
 so if use SecureEnchant, you lost the favours of Mojang
 
-## enableRejectReconnect
+## rejectReconnect
 default enabled
 
 if enable, will reject reconnect\
@@ -33,7 +33,7 @@ this option will direct cancel connect\
 no send disconnect packet\
 so no anyone can reconnect to server with your account
 
-## enableEncryptionToken
+## encryptionToken
 default disabled
 
 > ModMdo consider this is not cheat or hyper Vanilla category
@@ -112,7 +112,8 @@ server use local check, public key not be useful\
 public key only used in spawn token
 
 end this, next is...
-## enableDeadMessage
+
+## deadMessage
 default enabled
 
 if enable, when player dead will check player profile and send dead message\
@@ -132,3 +133,5 @@ maybe this function can make a funny game challenge?
 
 use ``` /modmdo itemDespawnTicks become <ticks> ``` to modify remove time\
 use ``` /modmdo itemDespawnTicks original ``` reset remove time to Vanilla value
+
+## 
