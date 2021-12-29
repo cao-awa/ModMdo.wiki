@@ -163,4 +163,4 @@ if disabled, game will stop game calculation, and will not accept new connect
 
 so this only have command, it will be reset when you disabled\
 we do not know what this use is, if useless, maybe delete it after few version\
-(maybe just make to funny)
+(maybe just blind make, for funny)
