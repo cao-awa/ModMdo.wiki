@@ -168,3 +168,27 @@ we do not know what this use is, if useless, maybe delete it after few version\
 (maybe just blind make, for funny)
 
 # Token command
+
+## regenerate
+
+use ``` /token regenerate ``` to spawn new token
+
+here have 3 options
+all, spawn token for all(default and ops)\
+``` /token regenerate all ```
+
+default, spawn token for default, do not change ops\
+``` /token regenerate default ```
+
+ops, spawn token for ops, do not change default\
+``` /token regenerate default ```
+
+## size
+
+use ``` /token size ``` to set random bytes size of spawn new token
+
+have 4 options, 128、256、512、1024
+
+example:\
+``` /token size 512 ```\
+this command will set random bytes to 512bytes
