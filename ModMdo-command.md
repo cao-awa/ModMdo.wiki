@@ -38,7 +38,9 @@ default disabled
 
 > ModMdo consider this is not cheat or hyper Vanilla category
 
-this option will spwan 128 random bytes\
+this option will spawn 128~1024 random bytes\
+(bytes size set by [token command](#Token-command))
+
 and encryption by AES256\
 (AES256 public key also is random spawn)
 
@@ -164,3 +166,5 @@ if disabled, game will stop game calculation, and will not accept new connect
 so this only have command, it will be reset when you disabled\
 we do not know what this use is, if useless, maybe delete it after few version\
 (maybe just blind make, for funny)
+
+# Token command
