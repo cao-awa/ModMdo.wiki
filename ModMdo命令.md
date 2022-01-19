@@ -172,3 +172,27 @@ default 和 ops 是不同的\
 (也许只是不知道干啥用瞎搞的)
 
 # Token命令
+
+## regenerate
+
+使用 ``` /token regenerate ``` 生成新的token
+
+以下三种参数
+all, 为所有token都重新生成(包括default和ops)\
+``` /token regenerate all ```
+
+default, 为default的token重新生成, ops的不变\
+``` /token regenerate default ```
+
+ops, 为ops的token重新生成, default的不变\
+``` /token regenerate default ```
+
+## size
+
+使用 ``` /token size ``` 来设置生成新token时使用的随机字节大小
+
+参数可选128、256、512、1024
+
+例如:\
+``` /token size 512 ```\
+此命令将会设置随机字节大小为512字节
