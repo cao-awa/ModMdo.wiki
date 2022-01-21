@@ -171,6 +171,10 @@ default 和 ops 是不同的\
 目前还不知道禁用有什么用, 如果没有用的话可能几个版本就会删了\
 (也许只是不知道干啥用瞎搞的)
 
+## runCommandFollow
+
+## joinServerFollow
+
 # Token命令
 
 ## regenerate
