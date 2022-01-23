@@ -218,7 +218,7 @@ onlineTime具有两种可选项\
 setDisplay和setScale
 
 setDisplay即设置显示, setScale则是设置时间尺度\
-时间尺度可选秒、分钟、小时、天、星期、月，最高只给到月刻度
+时间尺度可选秒、分钟、小时、天、月，最高只给到月刻度
 
 不建议在setDisplay以后修改时间刻度, 因为下线的玩家将不会被更新\
 可以disable以后再重新setDisplay即可完成刻度修改
