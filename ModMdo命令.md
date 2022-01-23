@@ -237,7 +237,7 @@ setDisplay即设置显示, setScale则是设置时间尺度\
 
 ## onlineTime
 
-运行 ``` /analyzer onlineTime ``` 来获取自己在服务器登录的总时间
+运行 ``` /analyzer onlineTime ``` 来获取自己在服务器在线的总时间
 
 ## vec
 
