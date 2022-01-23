@@ -234,3 +234,17 @@ run ``` /analyzer onlineTime ``` to get total online time of self in server
 ## vec
 
 run ``` /analyzer vec ``` to get dimension, position, rotation information of self in server
+
+# Server command
+
+## cpu
+
+run ``` /server cpu ``` to get cpu usage of server
+
+## memory
+
+run  ``` /server memory ``` to get memory usage of server
+
+## tps
+
+run  ``` /server tps ``` to get MSPT, target TPS, actual TPS of server
