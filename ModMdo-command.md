@@ -154,7 +154,7 @@ it is applicable urgent reduce lag when excessive entities cause server overload
 ## tickingGame
 default enabled(Vanilla)
 
-> no determined entry\
+> obsolete entries > since v1.0.17\
 > ModMdo consider this maybe is cheat or hyper Vanilla category\
 > recommended not to modify in no cheating game or Vanilla game
 
@@ -194,3 +194,33 @@ example:\
 this command will set random bytes to 512bytes
 
 # Ranking command
+
+## disable
+``` /ranking disable ``` \
+disable ranking feature, will remove displaying ranks
+
+## objects
+
+example: ``` /ranking object onlineTime ```\
+set ranking display object, a completed example: ``` /ranking objects onlineTime setDisplay {"text":"online time"} ```
+
+other object are same to this
+
+onlineTime have two options\
+setDisplay and setScale
+
+setDisplay is set display, setScale is set time scale\
+time scale can option second, minute, hour, day, month，the month is highest
+
+recommended not modify time scale after setDisplay, because not online player will not be update\
+can use disable and setDisplay again to make scale modify
+
+## randomSwitch
+
+random switch display object
+
+direct run command ``` /ranking randomSwitch ``` can random switch display to added object\
+use ``` /ranking randomSwitch interval 100 ``` to set auto switch every 100 ticks\
+use ``` /ranking randomSwitch interval 100 nodump ``` to set auto no dump switch every 100 ticks
+
+changed 100 in examples to -1 off the auto switch
