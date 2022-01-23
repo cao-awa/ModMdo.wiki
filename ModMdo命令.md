@@ -158,7 +158,7 @@ default 和 ops 是不同的\
 ## tickingGame
 默认启用(Vanilla)
 
-> 待确定条目\
+> 已废弃条目 > 自v1.0.17起\
 > ModMdo认为这可能属于作弊/超原版范畴\
 > 在禁止作弊或原版向的游戏中建议不要修改
 
@@ -202,3 +202,33 @@ ops, 为ops的token重新生成, default的不变\
 此命令将会设置随机字节大小为512字节
 
 # Ranking命令
+
+## disable
+``` /ranking disable ``` \
+禁用排行功能, 会清除正在显示的内容
+
+## objects
+
+例: ``` /ranking object onlineTime ```\
+设置排行中显示的内容, 完整的例子应该为: ``` /ranking objects onlineTime setDisplay {"text":"在线时间"} ```
+
+其他的内容也是一样的格式
+
+onlineTime具有两种可选项\
+setDisplay和setScale
+
+setDisplay即设置显示, setScale则是设置时间尺度\
+时间尺度可选秒、分钟、小时、天、星期、月，最高只给到月刻度
+
+不建议在setDisplay以后修改时间刻度, 因为下线的玩家将不会被更新\
+可以disable以后再重新setDisplay即可完成刻度修改
+
+## randomSwitch
+
+随机切换显示项目
+
+直接运行 ``` /ranking randomSwitch ``` 可以随机切换已经添加的项目\
+使用 ``` /ranking randomSwitch interval 100 ``` 来设置每100游戏刻自动随机切换\
+使用 ``` /ranking randomSwitch interval 100 nodump ``` 来设置每100游戏刻自动随机不重复切换
+
+将示例中的100替换为-1可以关闭自动切换
