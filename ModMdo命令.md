@@ -242,3 +242,17 @@ setDisplay即设置显示, setScale则是设置时间尺度\
 ## vec
 
 运行 ``` /analyzer vec ``` 来获取自己在服务器的维度、坐标、转向信息
+
+# Server命令
+
+## cpu
+
+运行 ``` /server cpu ``` 来获取服务器的cpu使用情况
+
+## memory
+
+运行  ``` /server memory ``` 来获取服务器的内存使用情况
+
+## tps
+
+运行  ``` /server tps ``` 来获取服务器的MSPT，目标TPS，实际TPS
