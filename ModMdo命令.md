@@ -232,3 +232,13 @@ setDisplay即设置显示, setScale则是设置时间尺度\
 使用 ``` /ranking randomSwitch interval 100 nodump ``` 来设置每100游戏刻自动随机不重复切换
 
 将示例中的100替换为-1可以关闭自动切换
+
+# Analyzer命令
+
+## onlineTime
+
+运行 ``` /analyzer onlineTime ``` 来获取自己在服务器登录的总时间
+
+## vec
+
+运行 ``` /analyzer vec ``` 来获取自己在服务器的维度、坐标、转向信息
