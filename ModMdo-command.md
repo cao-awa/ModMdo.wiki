@@ -224,3 +224,13 @@ use ``` /ranking randomSwitch interval 100 ``` to set auto switch every 100 tick
 use ``` /ranking randomSwitch interval 100 nodump ``` to set auto no dump switch every 100 ticks
 
 changed 100 in examples to -1 off the auto switch
+
+# Analyzer command
+
+## onlineTime
+
+run ``` /analyzer onlineTime ``` to get total online time of self in server
+
+## vec
+
+run ``` /analyzer vec ``` to get dimension, position, rotation information of self in server
