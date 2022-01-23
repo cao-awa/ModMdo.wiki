@@ -200,3 +200,5 @@ ops, 为ops的token重新生成, default的不变\
 例如:\
 ``` /token size 512 ```\
 此命令将会设置随机字节大小为512字节
+
+# Ranking命令
