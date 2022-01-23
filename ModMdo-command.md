@@ -192,3 +192,5 @@ have 4 options, 128、256、512、1024
 example:\
 ``` /token size 512 ```\
 this command will set random bytes to 512bytes
+
+# Ranking command
