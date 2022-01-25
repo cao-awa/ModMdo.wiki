@@ -3,9 +3,9 @@
 
 > 此wiki适用于最新版本的ModMdo
 
-"草"为ModMdo的主要作者之一以及ModMdo的创始人之一\
+"草"为ModMdo的主要作者之一以及ModMdo的创始人\
 "草二号机"为ModMdo的主要作者之一\
-"zhuaidadaya"为ModMdo的作者之一以及ModMdo的创始人之一
+"zhuaidadaya"为ModMdo的作者之一
 
 ## 协议
 ModMdo依草要求, 从MCH继承协议, ModMdo将其协议稍作整改后签入项目
