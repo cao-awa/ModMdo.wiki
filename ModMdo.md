@@ -3,6 +3,9 @@ this is a introduction of ModMdo
 
 > this wiki is for the latest ModMdo version
 
+"草" is ModMdo main author and originator\
+"草二号机" is ModMdo main author\
+"zhuaidadaya" is ModMdo author
 
 ## agreement
 "草" requirements ModMdo use the MCH agreement, extend the agreement from MCH, ModMdo modify and sign in project
@@ -37,7 +40,9 @@ if you want to get more details, in [[details]]
 # Next
 next page is [[ModMdo command]]
 
-## 小故事
+> waiting for translate
+
+## a story
 ModMdo的开发其实挺突然的, 只是因为某一天\
 草的minecraft服务器被黑客入侵啦, 黑客扫描IP和端口发现了草的服务器\
 因为服里有很多人没有正版, 所以没有打开正版验证, 就导致了黑客猖狂开挂, 非常嚣张\
@@ -101,3 +106,7 @@ ModMdo的开发其实挺突然的, 只是因为某一天\
 从 ModMdo v1.0.8 在服务器实装到此次编辑(2022.1.25)\
 之前那些人没有任何任何一个成功连接过服务器
 在它们尝试了几天没有成功后, 目前草的服务器以及没有外人尝试连接啦
+
+--write by "草二号机"\
+--detail modification by "草"
+--zhuaidadaya translated
