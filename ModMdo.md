@@ -109,5 +109,5 @@ ModMdo的开发其实挺突然的, 只是因为某一天\
 在它们尝试了几天没有成功后, 目前草的服务器以及没有外人尝试连接啦
 
 --write by "草二号机"\
---detail modification by "草"
+--detail modification by "草"\
 --zhuaidadaya translated
