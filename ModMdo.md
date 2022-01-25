@@ -40,9 +40,10 @@ if you want to get more details, in [[details]]
 # Next
 next page is [[ModMdo command]]
 
+## a story
+
 > waiting for translate
 
-## a story
 ModMdo的开发其实挺突然的, 只是因为某一天\
 草的minecraft服务器被黑客入侵啦, 黑客扫描IP和端口发现了草的服务器\
 因为服里有很多人没有正版, 所以没有打开正版验证, 就导致了黑客猖狂开挂, 非常嚣张\
