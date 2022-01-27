@@ -7,6 +7,10 @@
 "草二号机"为ModMdo的主要作者之一\
 "zhuaidadaya"为ModMdo的作者之一
 
+联系到草:\
+通过QQ: 1501917367
+或邮箱: 1501917367@qq.com
+
 ## 协议
 ModMdo依草要求, 从MCH继承协议, ModMdo将其协议稍作整改后签入项目
 
