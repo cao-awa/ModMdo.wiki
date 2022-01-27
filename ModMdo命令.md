@@ -256,3 +256,5 @@ setDisplay即设置显示, setScale则是设置时间尺度\
 ## tps
 
 运行  ``` /server tps ``` 来获取服务器的MSPT，目标TPS，实际TPS
+
+# Jump命令
