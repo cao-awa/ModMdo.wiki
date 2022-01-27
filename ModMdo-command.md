@@ -248,3 +248,5 @@ run  ``` /server memory ``` to get memory usage of server
 ## tps
 
 run  ``` /server tps ``` to get MSPT, target TPS, actual TPS of server
+
+# Jump command
