@@ -323,7 +323,7 @@ set token of server
 syntax: ``` /jump token set <name> <type> from <source> [source path] ```\
 example: ``` /jump token set test ops from jsonFile "token/token.json" ```
 
-it is mean: set "ops" token of "test", from "token/token.json" file\
+this command is mean: set "ops" token of "test", from "token/token.json" file\
 and this file is json format
 
 "type" option have "default" and "ops"
