@@ -278,7 +278,7 @@ this token is provided by current server
 
 "type" option only "default" and "ops"
 
-if no type select, will use client token\
+if no "type" select, will use client token\
 this usage need client have target server, and have token
 
 ## add
