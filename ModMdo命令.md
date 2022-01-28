@@ -172,8 +172,30 @@ default 和 ops 是不同的\
 (也许只是不知道干啥用瞎搞的)
 
 ## runCommandFollow
+默认为ops
+
+> ModMdo认为这不属于作弊/超原版范畴
+
+当设为ops时, 具有ops权限的玩家可以订阅运行命令事件\
+玩家运行命令时会报告给已订阅的玩家
+
+可选项有ops、all、disable\
+ops需要ops权限来订阅\
+all不需要权限来订阅\
+disable时任何人都不能订阅
 
 ## joinServerFollow
+默认为ops
+
+> ModMdo认为这不属于作弊/超原版范畴
+
+当设为ops时, 具有ops权限的玩家可以订阅加入游戏事件\
+玩家尝试加入游戏和被拒绝加入游戏时会报告给已订阅的玩家
+
+可选项有ops、all、disable\
+ops需要ops权限来订阅\
+all不需要权限来订阅\
+disable时任何人都不能订阅
 
 # Token命令
 
