@@ -177,6 +177,8 @@ default 和 ops 是不同的\
 
 # Token命令
 
+> ModMdo认为这不属于作弊/超原版范畴
+
 ## regenerate
 
 使用 ``` /token regenerate ``` 生成新的token
@@ -202,6 +204,8 @@ ops, 为ops的token重新生成, default的不变\
 此命令将会设置随机字节大小为512字节
 
 # Ranking命令
+
+> ModMdo认为这不属于作弊/超原版范畴
 
 ## disable
 ``` /ranking disable ``` \
@@ -235,6 +239,8 @@ setDisplay即设置显示, setScale则是设置时间尺度\
 
 # Analyzer命令
 
+> ModMdo认为这不属于作弊/超原版范畴
+
 ## onlineTime
 
 运行 ``` /analyzer onlineTime ``` 来获取自己在服务器在线的总时间
@@ -259,34 +265,34 @@ setDisplay即设置显示, setScale则是设置时间尺度\
 
 运行  ``` /server tps ``` 来获取服务器的MSPT，目标TPS，实际TPS
 
-# Jump command
+# Jump命令
 
-> ModMdo consider this is not cheat or hyper Vanilla category
+> ModMdo认为这不属于作弊/超原版范畴
 
-this command use to jump server\
-can connect other server in server
+这个命令用于跳转服务器
+可以在服务器中连接其他服务器
 
 ## to
-jump to server
+跳转服务器
 
-syntax: ``` /jump to <name> [type] ```\
-example: ``` /jump to test ops ```
+语法: ``` /jump to <name> [type] ```\
+示例: ``` /jump to test ops ```
 
-this command will jump server to "test", used "ops" token
-this token is provided by current server
+这个命令会跳转服务器到"test", 使用"ops"的token
+这个token由当前服务器提供
 
-"type" option have "default" and "ops"
+"type"选项有"default"和"ops"
 
-if no "type" select, will use client token\
-this usage need client have target server, and have token
+如果没有选择"type", 将会使用客户端token\
+这个用法需要客户端有目标服务器, 而且有token
 
 ## add
-add server to supported list
+添加服务器到支持列表
 
-syntax: ``` /jump add <name> <host> <port> ```\
-example: ``` /jump add test 127.0.0.1 25565 ```
+语法: ``` /jump add <name> <host> <port> ```\
+示例: ``` /jump add test 127.0.0.1 25565 ```
 
-"test" will show in jump list
+"test"将会显示在支持列表
 
 ## remove
 remove server from supported list
