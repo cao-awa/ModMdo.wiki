@@ -309,7 +309,7 @@ example: ``` /jump token remove test ```
 this command will remove "ops" and "default" token for "test"\
 if "test" has token, even just one, will remove, if not then error
 
-"type" option have "default" or "ops"\
+"type" option have "default" and "ops"\
 example: ``` /jump token remove test ops ```\
 this command will remove "ops" token for "test", do no remove "default" token
 
