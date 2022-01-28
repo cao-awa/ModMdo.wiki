@@ -276,13 +276,13 @@ example: ``` /jump to test ops ```
 this command will jump server to "test", used "ops" token
 this token is provided by current server
 
-"type" option only "default" and "ops"
+"type" option have "default" and "ops"
 
 if no "type" select, will use client token\
 this usage need client have target server, and have token
 
 ## add
-add server in supported list
+add server to supported list
 
 syntax: ``` /jump add <name> <host> <port> ```\
 example: ``` /jump add test 127.0.0.1 25565 ```
@@ -290,7 +290,7 @@ example: ``` /jump add test 127.0.0.1 25565 ```
 "test" will show in jump list
 
 ## remove
-remove server in supported list
+remove server from supported list
 
 syntax: ``` /jump remove <name> ```\
 example: ``` /jump remove test ```
@@ -298,7 +298,7 @@ example: ``` /jump remove test ```
 if "test" is existent, will remove, if not then error
 
 ## token
-setting token of server
+setting token of supported server
 
 ### remove
 remove token of server
@@ -309,7 +309,7 @@ example: ``` /jump token remove test ```
 this command will remove "ops" and "default" token for "test"\
 if "test" has token, even just one, will remove, if not then error
 
-type option have "default" or "ops"\
+"type" option have "default" or "ops"\
 example: ``` /jump token remove test ops ```\
 this command will remove "ops" token for "test", do no remove "default" token
 
@@ -326,9 +326,9 @@ example: ``` /jump token set test ops from jsonFile "token/token.json" ```
 it is mean: set "ops" token of "test", from "token/token.json" file\
 and this file is json format
 
-type option is "default" and "ops"
+"type" option have "default" and "ops"
 
-source option have "sourceFile", "jsonFile", "this"
+"source" option have "sourceFile", "jsonFile", "this"
 
 "sourceFile" it is direct token file, only token, no other information any things\
 format similar token file in ``` token/token.txt ```\
