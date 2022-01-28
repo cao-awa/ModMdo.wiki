@@ -245,6 +245,8 @@ setDisplay即设置显示, setScale则是设置时间尺度\
 
 # Server命令
 
+> ModMdo认为这不属于作弊/超原版范畴
+
 ## cpu
 
 运行 ``` /server cpu ``` 来获取服务器的cpu使用情况
@@ -257,4 +259,82 @@ setDisplay即设置显示, setScale则是设置时间尺度\
 
 运行  ``` /server tps ``` 来获取服务器的MSPT，目标TPS，实际TPS
 
-# Jump命令
+# Jump command
+
+> ModMdo consider this is not cheat or hyper Vanilla category
+
+this command use to jump server\
+can connect other server in server
+
+## to
+jump to server
+
+syntax: ``` /jump to <name> [type] ```\
+example: ``` /jump to test ops ```
+
+this command will jump server to "test", used "ops" token
+this token is provided by current server
+
+"type" option have "default" and "ops"
+
+if no "type" select, will use client token\
+this usage need client have target server, and have token
+
+## add
+add server to supported list
+
+syntax: ``` /jump add <name> <host> <port> ```\
+example: ``` /jump add test 127.0.0.1 25565 ```
+
+"test" will show in jump list
+
+## remove
+remove server from supported list
+
+syntax: ``` /jump remove <name> ```\
+example: ``` /jump remove test ```
+
+if "test" is existent, will remove, if not then error
+
+## token
+setting token of supported server
+
+### remove
+remove token of server
+
+syntax: ``` /jump token remove <name> [type] ```\
+example: ``` /jump token remove test ```
+
+this command will remove "ops" and "default" token for "test"\
+if "test" has token, even just one, will remove, if not then error
+
+"type" option have "default" or "ops"\
+example: ``` /jump token remove test ops ```\
+this command will remove "ops" token for "test", do no remove "default" token
+
+if "test" has "ops" token, will remove, if not then error
+
+"default" also is, just replace "ops" to "default"
+
+### set
+set token of server
+
+syntax: ``` /jump token set <name> <type> from <source> [source path] ```\
+example: ``` /jump token set test ops from jsonFile "token/token.json" ```
+
+it is mean: set "ops" token of "test", from "token/token.json" file\
+and this file is json format
+
+"type" option have "default" and "ops"
+
+"source" option have "sourceFile", "jsonFile", "this"
+
+"sourceFile" it is direct token file, only token, no other information any things\
+format similar token file in ``` token/token.txt ```\
+need a file path
+
+"jsonFile" it is json file\
+format similar token json file at ``` token/token.json ```\
+need a file path
+
+"this" is token in current server
