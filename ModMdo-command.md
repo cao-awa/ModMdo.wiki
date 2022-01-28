@@ -287,7 +287,7 @@ add server to supported list
 syntax: ``` /jump add <name> <host> <port> ```\
 example: ``` /jump add test 127.0.0.1 25565 ```
 
-"test" will show in jump list
+"test" will show in supported list
 
 ## remove
 remove server from supported list
