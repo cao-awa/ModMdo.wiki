@@ -267,8 +267,6 @@ run  ``` /server tps ``` to get MSPT, target TPS, actual TPS of server
 this command use to jump server\
 can connect other server in server
 
-use ``` /jump to <name> ``` to jump server
-
 ## to
 jump to server
 
