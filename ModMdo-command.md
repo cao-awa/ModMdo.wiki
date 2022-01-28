@@ -167,8 +167,33 @@ so this only have command, it will be reset when you disabled\
 we do not know what this use is, if useless, maybe delete it after few version\
 (maybe just blind make, for funny)
 
-# Token command
+## runCommandFollow
+default is ops
 
+> ModMdo consider this is not cheat or hyper Vanilla category
+
+when ops, ops player can follow run command event\
+will report to following player when player run command
+
+option have "ops", "all", "disable"\
+"ops" need ops permission to follow\
+"all" is anyone can follow\
+"disable" is anyone cannot follow
+
+## joinServerFollow
+default is ops
+
+> ModMdo consider this is not cheat or hyper Vanilla category
+
+when ops, ops player can follow join game event\
+will report to following player when player try join game or rejected join by ModMdo
+
+option have "ops", "all", "disable"\
+"ops" need ops permission to follow\
+"all" is anyone can follow\
+"disable" is anyone cannot follow
+
+# Token command
 
 > ModMdo consider this is not cheat or hyper Vanilla category
 
