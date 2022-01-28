@@ -295,52 +295,52 @@ setDisplay即设置显示, setScale则是设置时间尺度\
 "test"将会显示在支持列表
 
 ## remove
-remove server from supported list
+从支持列表中删除服务器
 
-syntax: ``` /jump remove <name> ```\
-example: ``` /jump remove test ```
+语法: ``` /jump remove <name> ```\
+示例: ``` /jump remove test ```
 
-if "test" is existent, will remove, if not then error
+如果"test"存在, 将删除, 如果不存在则会出错
 
 ## token
-setting token of supported server
+设置支持的服务器的token
 
 ### remove
-remove token of server
+删除服务器的token
 
-syntax: ``` /jump token remove <name> [type] ```\
-example: ``` /jump token remove test ```
+语法: ``` /jump token remove <name> [type] ```\
+示例: ``` /jump token remove test ```
 
-this command will remove "ops" and "default" token for "test"\
-if "test" has token, even just one, will remove, if not then error
+这个命令会删除"test"的"ops"和"default"的token\
+如果"test"有token, 即便就一个, 则会清除, 如果没有则会出错
 
-"type" option have "default" or "ops"\
-example: ``` /jump token remove test ops ```\
-this command will remove "ops" token for "test", do no remove "default" token
+"type"选项有"default"和"ops"\
+示例: ``` /jump token remove test ops ```\
+这个命令会删除"test"的"ops"的token, 不会删除"default"的token
 
-if "test" has "ops" token, will remove, if not then error
+如果"test"有"ops"的token, 将删除, 如果没有则会出错
 
-"default" also is, just replace "ops" to "default"
+"default"也是一样, 只是把"ops"换为"default"
 
 ### set
-set token of server
+设置服务器的token
 
-syntax: ``` /jump token set <name> <type> from <source> [source path] ```\
-example: ``` /jump token set test ops from jsonFile "token/token.json" ```
+语法: ``` /jump token set <name> <type> from <source> [source path] ```\
+示例: ``` /jump token set test ops from jsonFile "token/token.json" ```
 
-it is mean: set "ops" token of "test", from "token/token.json" file\
-and this file is json format
+这条命令的意思是: 从"token/token.json"文件设置"test"的"ops"的token\
+以及这个文件是json格式的
 
-"type" option have "default" and "ops"
+"type"选项有"default"和"ops"
 
-"source" option have "sourceFile", "jsonFile", "this"
+"source"选项有"sourceFile"、"jsonFile"、"this"
 
-"sourceFile" it is direct token file, only token, no other information any things\
-format similar token file in ``` token/token.txt ```\
-need a file path
+"sourceFile"是直接的token文件, 只有token, 没有其他任何内容\
+格式就像是在 ``` token/token.txt ``` 的token文件\
+需要一个文件路径
 
-"jsonFile" it is json file\
-format similar token json file at ``` token/token.json ```\
-need a file path
+"jsonFile"是json文件\
+格式就像是在 ``` token/token.json ``` 的token文件
+需要一个文件路径
 
-"this" is token in current server
+"this"是当前服务器的token
