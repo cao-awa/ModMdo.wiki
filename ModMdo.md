@@ -7,6 +7,10 @@ this is a introduction of ModMdo
 "草二号机" is ModMdo main author\
 "zhuaidadaya" is ModMdo author
 
+contact to "草":
+use Tencent QQ: 1501917367
+or mail: 1501917367@qq.com
+
 ## agreement
 "草" requirements ModMdo use the MCH agreement, extend the agreement from MCH, ModMdo modify and sign in project
 
