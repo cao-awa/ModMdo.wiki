@@ -167,6 +167,16 @@ so this only have command, it will be reset when you disabled\
 we do not know what this use is, if useless, maybe delete it after few version\
 (maybe just blind make, for funny)
 
+## timeActive
+default enabled(Vanilla)
+
+> ModMdo consider this maybe is cheat\
+> recommended not to modify in no cheating game or Vanilla game
+
+if enabled, server world time will function properly, is Vanilla option\
+if disabled, server world time will not be update, effect like command ``` /daylock ``` in bedrock editon
+but will not be lock time to day, it can be day or night
+
 ## runCommandFollow
 default is ops
 
