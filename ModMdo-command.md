@@ -203,6 +203,14 @@ option have "ops", "all", "disable"\
 "all" is anyone can follow\
 "disable" is anyone cannot follow
 
+## tokenCheckTimeLimit
+default 3000ms
+
+> ModMdo consider this is not cheat or hyper Vanilla category
+
+this option can set time out limit of token check, unit used milliseconds\
+player must completed sent token and checked by the server, else will be disconnect
+
 # Token command
 
 > ModMdo consider this is not cheat or hyper Vanilla category
@@ -225,14 +233,17 @@ ops, spawn token for ops, do not change default\
 
 use ``` /token size ``` to set random bytes size of spawn new token
 
-have 4 options, 128、256、512、1024
+have 4 options, 128、256、512、1024 or custom
 
 example:\
 ``` /token size 512 ```\
 this command will set random bytes to 512bytes
 
-# Ranking command
+example:\
+``` /token size custom 114514 ```\
+this command will set random bytes to 114514bytes
 
+# Ranking command
 
 > ModMdo consider this is not cheat or hyper Vanilla category
 
