@@ -268,8 +268,30 @@ setDisplay和setScale
 setDisplay即设置显示, setScale则是设置时间尺度\
 时间尺度可选秒、分钟、小时、天、月，最高只给到月刻度
 
-不建议在setDisplay以后修改时间刻度, 因为下线的玩家将不会被更新\
-可以disable以后再重新setDisplay即可完成刻度修改
+### deaths
+用于排行死亡次数\
+``` /ranking objects deaths setDisplay {"text":"deaths"} ```
+
+### destroyBlocks
+用于排行玩家挖掘的方块数\
+``` /ranking objects destroyBlocks setDisplay {"text":"destroy blocks"} ```
+
+### onlineTimes
+用于排行在线时间(ModMdo时间)\
+如果服务器不是一直使用ModMdo, 那么这个数据可能比 gameOnlineTime 排行出来的更少\
+假设一直使用, 这个数据可能在服务器卡顿时比 gameOnlineTime 排行出来更多\
+
+因为此时间记录为真实时间, 而原版所使用的记录则为tick\
+因此当tick时间过长时, gameOnlineTime 就会少于真实时间
+``` /ranking objects onlineTime setDisplay {"text":"online time"} ```
+
+### gameOnlineTimes
+用于排行在线时间(游戏时间)\
+``` /ranking objects gameOnlineTime setDisplay {"text":"online time"} ```
+
+### tradesWithVillager
+用于排行玩家与村民交易的次数\
+``` /ranking objects destroyBlocks setDisplay {"text":"destroy blocks"} ```
 
 ## randomSwitch
 
