@@ -258,14 +258,36 @@ set ranking display object, a completed example: ``` /ranking objects onlineTime
 
 other object are same to this
 
-onlineTime have two options\
+onlineTime and gameOnlineTime have two options\
 setDisplay and setScale
 
 setDisplay is set display, setScale is set time scale\
 time scale can option second, minute, hour, day, month，the month is highest
 
-recommended not modify time scale after setDisplay, because not online player will not be update\
-can use disable and setDisplay again to make scale modify
+### deaths
+use to rank deaths\
+``` /ranking objects deaths setDisplay {"text":"deaths"} ```
+
+### destroyBlocks
+use to rank destroy blocks of player\
+``` /ranking objects destroyBlocks setDisplay {"text":"destroy blocks"} ```
+
+### onlineTimes
+use to rank online times(ModMdo time)\
+if server is not always use ModMdo, then this data may less than gameOnlineTime object\
+assumed to always use, this data may more than gameOnlineTime object if server lags
+
+because this recorder using real time, and Vanilla recorder using tick\
+so gameOnlineTime will less than real time if tick time too long
+``` /ranking objects onlineTime setDisplay {"text":"online time"} ```
+
+### gameOnlineTimes
+use to rank online times(game time)\
+``` /ranking objects gameOnlineTime setDisplay {"text":"online time"} ```
+
+### tradesWithVillager
+use to rank trades with villager of player\
+``` /ranking objects destroyBlocks setDisplay {"text":"destroy blocks"} ```
 
 ## randomSwitch
 
