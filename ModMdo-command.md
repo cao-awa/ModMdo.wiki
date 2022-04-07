@@ -251,10 +251,10 @@ this command will set random bytes to 114514bytes
 ``` /ranking disable ``` \
 disable ranking feature, will remove displaying ranks
 
-## objects
+## create
 
-example: ``` /ranking object onlineTime ```\
-set ranking display object, a completed example: ``` /ranking objects onlineTime setDisplay {"text":"online time"} ```
+example: ``` /ranking create onlineTime ```\
+set ranking display object, a completed example: ``` /ranking create onlineTime setDisplay {"text":"online time"} ```
 
 other object are same to this
 
@@ -266,11 +266,11 @@ time scale can option second, minute, hour, day, month，the month is highest
 
 ### deaths
 use to rank deaths\
-``` /ranking objects deaths setDisplay {"text":"deaths"} ```
+``` /ranking create deaths setDisplay {"text":"deaths"} ```
 
 ### destroyBlocks
 use to rank destroy blocks of player\
-``` /ranking objects destroyBlocks setDisplay {"text":"destroy blocks"} ```
+``` /ranking create destroyBlocks setDisplay {"text":"destroy blocks"} ```
 
 ### onlineTimes
 use to rank online times(ModMdo time)\
@@ -279,15 +279,15 @@ assumed to always use, this data may more than gameOnlineTime object if server l
 
 because this recorder using real time, and Vanilla recorder using tick\
 so gameOnlineTime will less than real time if tick time too long
-``` /ranking objects onlineTime setDisplay {"text":"online time"} ```
+``` /ranking create onlineTime setDisplay {"text":"online time"} ```
 
 ### gameOnlineTimes
 use to rank online times(game time)\
-``` /ranking objects gameOnlineTime setDisplay {"text":"online time"} ```
+``` /ranking create gameOnlineTime setDisplay {"text":"online time"} ```
 
 ### tradesWithVillager
 use to rank trades with villager of player\
-``` /ranking objects destroyBlocks setDisplay {"text":"destroy blocks"} ```
+``` /ranking create destroyBlocks setDisplay {"text":"destroy blocks"} ```
 
 ## randomSwitch
 
@@ -301,32 +301,40 @@ changed 100 in examples to -1 off the auto switch
 
 # Analyzer command
 
-
 > ModMdo consider this is not cheat or hyper Vanilla category
 
-## onlineTime
+## self
 
-run ``` /analyzer onlineTime ``` to get total online time of self in server
+### vec
 
-## vec
+run ``` /analyzer self vec ``` to get dimension, position, rotation information of self in server
 
-run ``` /analyzer vec ``` to get dimension, position, rotation information of self in server
+### gameOnlineTime
 
-# Server command
+run ``` /analyzer self gameOnlineTime ``` to get online time of self
 
-> ModMdo consider this is not cheat or hyper Vanilla category
+## server
 
-## cpu
+### cpu
 
-run ``` /server cpu ``` to get cpu usage of server
+run ``` /analyzer server cpu ``` to get cpu usage of server
 
-## memory
+### memory
 
-run  ``` /server memory ``` to get memory usage of server
+run ``` /analyzer server memory ``` to get memory usage of server
 
-## tps
+### tps
 
-run  ``` /server tps ``` to get MSPT, target TPS, actual TPS of server
+run ``` /analyzer server tps ``` to show 20 times tick in actionbar
+
+run ``` /analyzer server tps while 1000 ``` to show 1000 times tick in actionbar
+
+run ``` /analyzer server tps keep ``` to show tick monitor in actionbar
+
+run ``` /analyzer server tps subscribe ``` to subscribe to tps monitor, run above three commands will auto subscribe
+if subscribed, run this command again to unsubscribe
+
+run ``` /analyzer server tps stop ``` to stop tick analyzer
 
 # Jump command
 
