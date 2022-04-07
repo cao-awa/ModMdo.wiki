@@ -335,7 +335,7 @@ setDisplay即设置显示, setScale则是设置时间尺度\
 
 使用 ``` /analyzer server tps keep ``` 在actionbar显示tps监视
 
-使用 ``` /analyzer server tps subscribe ``` 来订阅tps监视器, 运行以上三个命令会自动订阅
+使用 ``` /analyzer server tps subscribe ``` 来订阅tps监视器, 运行以上三个命令会自动订阅\
 如果已经订阅, 再运行一次此命令即可取消订阅
 
 使用 ``` /analyzer server tps stop ``` 来停止tps监视器
