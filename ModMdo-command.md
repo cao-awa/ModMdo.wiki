@@ -331,7 +331,7 @@ run ``` /analyzer server tps while 1000 ``` to show 1000 times tick in actionbar
 
 run ``` /analyzer server tps keep ``` to show tick monitor in actionbar
 
-run ``` /analyzer server tps subscribe ``` to subscribe to tps monitor, run above three commands will auto subscribe
+run ``` /analyzer server tps subscribe ``` to subscribe to tps monitor, run above three commands will auto subscribe\
 if subscribed, run this command again to unsubscribe
 
 run ``` /analyzer server tps stop ``` to stop tick analyzer
