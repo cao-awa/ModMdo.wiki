@@ -255,10 +255,10 @@ ops, 为ops的token重新生成, default的不变\
 ``` /ranking disable ``` \
 禁用排行功能, 会清除正在显示的内容
 
-## objects
+## create
 
-例: ``` /ranking object onlineTime ```\
-设置排行中显示的内容, 完整的例子应该为: ``` /ranking objects onlineTime setDisplay {"text":"在线时间"} ```
+例: ``` /ranking create onlineTime ```\
+设置排行中显示的内容, 完整的例子应该为: ``` /ranking create onlineTime setDisplay {"text":"在线时间"} ```
 
 其他的内容也是一样的格式
 
@@ -270,11 +270,11 @@ setDisplay即设置显示, setScale则是设置时间尺度\
 
 ### deaths
 用于排行死亡次数\
-``` /ranking objects deaths setDisplay {"text":"deaths"} ```
+``` /ranking create deaths setDisplay {"text":"deaths"} ```
 
 ### destroyBlocks
 用于排行玩家挖掘的方块数\
-``` /ranking objects destroyBlocks setDisplay {"text":"destroy blocks"} ```
+``` /ranking create destroyBlocks setDisplay {"text":"destroy blocks"} ```
 
 ### onlineTimes
 用于排行在线时间(ModMdo时间)\
@@ -283,15 +283,15 @@ setDisplay即设置显示, setScale则是设置时间尺度\
 
 因为此时间记录为真实时间, 而原版所使用的记录则为tick\
 因此当tick时间过长时, gameOnlineTime 就会少于真实时间
-``` /ranking objects onlineTime setDisplay {"text":"online time"} ```
+``` /ranking create onlineTime setDisplay {"text":"online time"} ```
 
 ### gameOnlineTimes
 用于排行在线时间(游戏时间)\
-``` /ranking objects gameOnlineTime setDisplay {"text":"online time"} ```
+``` /ranking create gameOnlineTime setDisplay {"text":"online time"} ```
 
 ### tradesWithVillager
 用于排行玩家与村民交易的次数\
-``` /ranking objects destroyBlocks setDisplay {"text":"destroy blocks"} ```
+``` /ranking create destroyBlocks setDisplay {"text":"destroy blocks"} ```
 
 ## randomSwitch
 
@@ -307,29 +307,38 @@ setDisplay即设置显示, setScale则是设置时间尺度\
 
 > ModMdo认为这不属于作弊/超原版范畴
 
-## onlineTime
+## self
 
-运行 ``` /analyzer onlineTime ``` 来获取自己在服务器在线的总时间
+### vec
 
-## vec
+使用 ``` /analyzer self vec ``` 来获取自己在服务器中的维度、 坐标、旋转信息
 
-运行 ``` /analyzer vec ``` 来获取自己在服务器的维度、坐标、转向信息
+### gameOnlineTime
 
-# Server命令
+使用 ``` /analyzer self gameOnlineTime ``` 来获取自己的在线时间
 
-> ModMdo认为这不属于作弊/超原版范畴
+## server
 
-## cpu
+### cpu
 
-运行 ``` /server cpu ``` 来获取服务器的cpu使用情况
+使用 ``` /analyzer server cpu ``` 来获取服务器cpu使用
 
-## memory
+### memory
 
-运行  ``` /server memory ``` 来获取服务器的内存使用情况
+使用 ``` /analyzer server memory ``` 来获取服务器内存使用
 
-## tps
+### tps
 
-运行  ``` /server tps ``` 来获取服务器的MSPT，目标TPS，实际TPS
+使用 ``` /analyzer server tps ``` 在actionbar中显示20次tick
+
+使用 ``` /analyzer server tps while 1000 ``` 在actionbar中显示1000次tick
+
+使用 ``` /analyzer server tps keep ``` 在actionbar显示tps监视
+
+使用 ``` /analyzer server tps subscribe ``` 来订阅tps监视器, 运行以上三个命令会自动订阅
+如果已经订阅, 再运行一次此命令即可取消订阅
+
+使用 ``` /analyzer server tps stop ``` 来停止tps监视器
 
 # Jump命令
 
