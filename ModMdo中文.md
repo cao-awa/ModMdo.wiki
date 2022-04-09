@@ -31,7 +31,7 @@ ModMdo需要Fabric Loader和Fabric API\
 
 你可以在版本分支的md文件里面查看最低版本需求
 
-你可以在[releases](https://github.com/zhuaidadaya/ModMdo/releases)里面下载到ModMdo
+你可以在 [releases](https://github.com/zhuaidadaya/ModMdo/releases) 里面下载到ModMdo
 ## 都做了什么
 我们用Fabric修改了Minecraft
 
