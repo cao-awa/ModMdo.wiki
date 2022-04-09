@@ -38,8 +38,16 @@ we modified Minecraft, used Fabric
 this mod maybe incompatible to other mods\
 (because we used ``` @Overwrite ``` in mixins)\
 but we will do best compatible if we can
+``` 
+solved compatibility issues:
+Lithium -> @Overwrite for ItemEntity cause conflict to lithium
+solved in v1.0.25
 
-if you want to get more details, in [[details]]
+no anything else
+```
+## other
+if you wanna got more details, contact to we, we will make a detailed explains at time
+(update in md files)
 
 # Next
 next page is [[ModMdo command]]
