@@ -211,6 +211,24 @@ default 3000ms
 this option can set time out limit of login check, unit used milliseconds\
 player must completed checked by the server, else will be disconnect
 
+## useModmdoWhitelist
+default disable
+
+> ModMdo consider this is not cheat or hyper Vanilla category
+
+use modmdo whitelist to ensure player will send identifier when connect to server
+this is independent of the Vanilla whitelist, did not need to use together
+so if you want use this function, then please do not enable Vanilla whitelist
+
+## whitelist
+need enable modmdo whitelist to use this command
+
+### remove
+remove a whitelist record of player
+
+example:
+``` /modmdo whitelist remove Player233 ```
+
 # Ranking command
 
 > ModMdo consider this is not cheat or hyper Vanilla category
