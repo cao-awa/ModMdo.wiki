@@ -143,7 +143,7 @@ disable时任何人都不能订阅
 所以如果你想使用这个功能, 那就请不要弃用Vanilla白名单
 
 ## whitelist
-需要启用modmdo白名单来使用此功能
+需要启用modmdo白名单来使用此命令
 
 ### remove
 删除玩家的白名单记录
@@ -243,3 +243,21 @@ setDisplay即设置显示, setScale则是设置时间尺度\
 如果已经订阅, 再运行一次此命令即可取消订阅
 
 使用 ``` /analyzer server tps stop ``` 来停止tps监视器
+
+# temporary-whitelist命令
+需要启用modmdo白名单来使用此功能
+
+## add
+使用一个玩家名称添加临时白名单
+
+例子:
+``` /temporary whitelist add Player233 ```
+
+这个命令将为此玩家创建一个五分钟的白名单
+玩家需要在五分钟内进入服务器
+如果玩家加入, 这个白名单将转换为永久白名单
+不然此白名单将会过期
+
+如果一个不是你期望加入的同名玩家获得了这个白名单
+你需要自行检查
+然后使用 ``` /modmdo whitelist remove PlayerName ``` 来清除这个白名单
