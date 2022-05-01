@@ -207,45 +207,13 @@ ops需要ops权限来订阅\
 all不需要权限来订阅\
 disable时任何人都不能订阅
 
-## tokenCheckTimeLimit
+## loginCheckTimeLimit
 默认为3000ms
 
 > ModMdo认为这不属于作弊/超原版范畴
 
-这个选项可以检查token时的超时时间, 使用的单位是毫秒\
-玩家必须在超时前完整地发送token并通过服务器检查, 否则会被断开连接
-
-# Token命令
-
-> ModMdo认为这不属于作弊/超原版范畴
-
-## regenerate
-
-使用 ``` /token regenerate ``` 生成新的token
-
-以下三种参数
-all, 为所有token都重新生成(包括default和ops)\
-``` /token regenerate all ```
-
-default, 为default的token重新生成, ops的不变\
-``` /token regenerate default ```
-
-ops, 为ops的token重新生成, default的不变\
-``` /token regenerate default ```
-
-## size
-
-使用 ``` /token size ``` 来设置生成新token时使用的随机字节大小
-
-参数可选128、256、512、1024或者custom
-
-例如:\
-``` /token size 512 ```\
-此命令将会设置随机字节大小为512字节
-
-再例如:\
-``` /token size custom 114514 ```\
-此命令将会设置随机字节大小为114514字节
+这个选项可以设置登录时检查的超时时间, 使用的单位是毫秒\
+玩家必须在超时前完整地通过服务器检查, 否则会被断开连接
 
 # Ranking命令
 
@@ -339,83 +307,3 @@ setDisplay即设置显示, setScale则是设置时间尺度\
 如果已经订阅, 再运行一次此命令即可取消订阅
 
 使用 ``` /analyzer server tps stop ``` 来停止tps监视器
-
-# Jump命令
-
-> ModMdo认为这不属于作弊/超原版范畴
-
-这个命令用于跳转服务器
-可以在服务器中连接其他服务器
-
-## to
-跳转服务器
-
-语法: ``` /jump to <name> [type] ```\
-示例: ``` /jump to test ops ```
-
-这个命令会跳转服务器到"test", 使用"ops"的token
-这个token由当前服务器提供
-
-"type"选项有"default"和"ops"
-
-如果没有选择"type", 将会使用客户端token\
-这个用法需要客户端有目标服务器, 而且有token
-
-## add
-添加服务器到支持列表
-
-语法: ``` /jump add <name> <host> <port> ```\
-示例: ``` /jump add test 127.0.0.1 25565 ```
-
-"test"将会显示在支持列表
-
-## remove
-从支持列表中删除服务器
-
-语法: ``` /jump remove <name> ```\
-示例: ``` /jump remove test ```
-
-如果"test"存在, 将删除, 如果不存在则会出错
-
-## token
-设置支持的服务器的token
-
-### remove
-删除服务器的token
-
-语法: ``` /jump token remove <name> [type] ```\
-示例: ``` /jump token remove test ```
-
-这个命令会删除"test"的"ops"和"default"的token\
-如果"test"有token, 即便就一个, 则会清除, 如果没有则会出错
-
-"type"选项有"default"和"ops"\
-示例: ``` /jump token remove test ops ```\
-这个命令会删除"test"的"ops"的token, 不会删除"default"的token
-
-如果"test"有"ops"的token, 将删除, 如果没有则会出错
-
-"default"也是一样, 只是把"ops"换为"default"
-
-### set
-设置服务器的token
-
-语法: ``` /jump token set <name> <type> from <source> [source path] ```\
-示例: ``` /jump token set test ops from jsonFile "token/token.json" ```
-
-这条命令的意思是: 从"token/token.json"文件设置"test"的"ops"的token\
-以及这个文件是json格式的
-
-"type"选项有"default"和"ops"
-
-"source"选项有"sourceFile"、"jsonFile"、"this"
-
-"sourceFile"是直接的token文件, 只有token, 没有其他任何内容\
-格式就像是在 ``` token/token.txt ``` 的token文件\
-需要一个文件路径
-
-"jsonFile"是json文件\
-格式就像是在 ``` token/token.json ``` 的token文件
-需要一个文件路径
-
-"this"是当前服务器的token
