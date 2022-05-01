@@ -239,3 +239,22 @@ run ``` /analyzer server tps subscribe ``` to subscribe to tps monitor, run abov
 if subscribed, run this command again to unsubscribe
 
 run ``` /analyzer server tps stop ``` to stop tick analyzer
+
+# temporary-whitelist
+need enable modmdo whitelist to use this command
+
+## add
+add a temporary whitelist using a player name
+
+example:
+``` /temporary whitelist add Player233 ```
+
+this command will create a five minutes whitelist for this player
+player need join server within five minutes
+if player joined, this whitelist will transform to a permanent whitelist
+else then this whitelist will be expired
+
+if a player not who you need using matching name join server get this whitelist
+you need check it by you self
+and use ``` /modmdo whitelist remove PlayerName ``` to remove this whitelist
+
