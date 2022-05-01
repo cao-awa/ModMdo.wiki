@@ -215,6 +215,24 @@ disable时任何人都不能订阅
 这个选项可以设置登录时检查的超时时间, 使用的单位是毫秒\
 玩家必须在超时前完整地通过服务器检查, 否则会被断开连接
 
+## useModmdoWhitelist
+默认关闭
+
+> ModMdo认为这不属于作弊/超原版范畴
+
+使用modmdo白名单来确保玩家加入游戏时会发送id
+这是独立于Vanilla白名单的, 这两个东西不需要一起使用
+所以如果你想使用这个功能, 那就请不要弃用Vanilla白名单
+
+## whitelist
+需要启用modmdo白名单来使用此功能
+
+### remove
+删除玩家的白名单记录
+
+example:
+``` /modmdo whitelist remove Player233 ```
+
 # Ranking命令
 
 > ModMdo认为这不属于作弊/超原版范畴
