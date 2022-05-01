@@ -134,8 +134,8 @@ default disable
 
 > ModMdo consider this is not cheat or hyper Vanilla category
 
-use modmdo whitelist to ensure player will send identifier when connect to server
-this is independent of the Vanilla whitelist, did not need to use together
+use modmdo whitelist to ensure player will send identifier when connect to server\
+this is independent of the Vanilla whitelist, did not need to use together\
 so if you want use this function, then please do not enable Vanilla whitelist
 
 ## whitelist
@@ -249,12 +249,12 @@ add a temporary whitelist using a player name
 example:
 ``` /temporary whitelist add Player233 ```
 
-this command will create a five minutes whitelist for this player
-player need join server within five minutes
-if player joined, this whitelist will transform to a permanent whitelist
+this command will create a five minutes whitelist for this player\
+player need join server within five minutes\
+if player joined, this whitelist will transform to a permanent whitelist\
 else then this whitelist will be expired
 
-if a player not who you need using matching name join server get this whitelist
-you need check it by you self
+if a player not who you need using matching name join server get this whitelist\
+you need check it by you self\
 and use ``` /modmdo whitelist remove PlayerName ``` to remove this whitelist
 
