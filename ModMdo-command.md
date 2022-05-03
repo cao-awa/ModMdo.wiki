@@ -153,15 +153,16 @@ need enable modmdo whitelist to use this command
 
 > ModMdo consider this is not cheat or hyper Vanilla category
 
-when enable, ModMdo will not to check player name
-only need player identifier is recorded
+when enable, ModMdo will not to check player name\
+only need player identifier is white-listed
 
 ## clearEnchantIfLevelTooHigh
 default disable\
 
 > ModMdo consider this is not cheat or hyper Vanilla category
 
-when enable, ModMdo will clear all enchantment for target item
+when enable, if enchantment level of item is higher than settings\
+ModMdo will clear all enchantment for target item
 
 example:
 ``` /modmdo whitelist remove Player233 ```
