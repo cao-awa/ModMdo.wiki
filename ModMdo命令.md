@@ -151,6 +151,23 @@ disable时任何人都不能订阅
 example:
 ``` /modmdo whitelist remove Player233 ```
 
+## onlyCheckIdentifier
+默认关闭\
+需要启用modmdo白名单来使用此命令
+
+> ModMdo认为这不属于作弊/超原版范畴
+
+当启用时, ModMdo将不会检查玩家的名称\
+只需要玩家的id在白名单中
+
+## clearEnchantIfLevelTooHigh
+默认关闭\
+
+> ModMdo认为这不属于作弊/超原版范畴
+
+当启用时, 如果一个物品中存在超过限制的附魔等级\
+ModMdo将清除此物品的所有附魔
+
 # Ranking命令
 
 > ModMdo认为这不属于作弊/超原版范畴
