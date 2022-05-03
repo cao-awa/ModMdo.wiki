@@ -139,10 +139,29 @@ this is independent of the Vanilla whitelist, did not need to use together\
 so if you want use this function, then please do not enable Vanilla whitelist
 
 ## whitelist
+
+> ModMdo consider this is not cheat or hyper Vanilla category
+
 need enable modmdo whitelist to use this command
 
 ### remove
 remove a whitelist record of player
+
+## onlyCheckIdentifier
+default disable\
+need enable modmdo whitelist to use this command
+
+> ModMdo consider this is not cheat or hyper Vanilla category
+
+when enable, ModMdo will not to check player name
+only need player identifier is recorded
+
+## clearEnchantIfLevelTooHigh
+default disable\
+
+> ModMdo consider this is not cheat or hyper Vanilla category
+
+when enable, ModMdo will clear all enchantment for target item
 
 example:
 ``` /modmdo whitelist remove Player233 ```
