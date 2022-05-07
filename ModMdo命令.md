@@ -168,6 +168,19 @@ example:
 当启用时, 如果一个物品中存在超过限制的附魔等级\
 ModMdo将清除此物品的所有附魔
 
+
+## compatibleOnlineMode
+默认启用\
+需要启用modmdo白名单来使用此命令
+
+> ModMdo认为这不属于作弊/超原版范畴
+
+当启用时, 玩家可以在启用ModMdo白名单时不通过ModMdo加入游戏\
+但是玩家必须有正版账号\
+然后玩家就可以被添加进临时白名单, 接下来的操作和使用ModMdo是没有什么区别的
+
+when disable, then player must join with ModMdo
+
 # Ranking命令
 
 > ModMdo认为这不属于作弊/超原版范畴
