@@ -167,6 +167,19 @@ ModMdo will clear all enchantment for target item
 example:
 ``` /modmdo whitelist remove Player233 ```
 
+## compatibleOnlineMode
+default enable\
+
+> ModMdo consider this is not cheat or hyper Vanilla category
+
+need enable modmdo whitelist to use this command
+
+when enable, player can join without ModMdo when using ModMdo whitelist\
+but player must have minecraft account\
+then player can be add to temporary whitelist, next is not diff than using ModMdo
+
+when disable, then player must join with ModMdo
+
 # Ranking command
 
 > ModMdo consider this is not cheat or hyper Vanilla category
