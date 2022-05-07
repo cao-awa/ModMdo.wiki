@@ -147,6 +147,15 @@ need enable modmdo whitelist to use this command
 ### remove
 remove a whitelist record of player
 
+example:
+``` /modmdo whitelist remove Player233 ```
+
+example:
+``` /modmdo whitelist remove Player233 ```
+
+### list 
+show all players in whitelist
+
 ## onlyCheckIdentifier
 default disable\
 need enable modmdo whitelist to use this command
@@ -163,9 +172,6 @@ default disable\
 
 when enable, if enchantment level of item is higher than settings\
 ModMdo will clear all enchantment for target item
-
-example:
-``` /modmdo whitelist remove Player233 ```
 
 ## compatibleOnlineMode
 default enable\
@@ -290,3 +296,11 @@ if a player not who you need using matching name join server get this whitelist\
 you need check it by you self\
 and use ``` /modmdo whitelist remove PlayerName ``` to remove this whitelist
 
+## remove 
+remove a temporary whitelist record of player
+
+example:
+``` /temporary whitelist remove Player233 ```
+
+## list 
+show all players in temporary whitelist 
