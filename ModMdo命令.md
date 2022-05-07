@@ -148,8 +148,11 @@ disable时任何人都不能订阅
 ### remove
 删除玩家的白名单记录
 
-example:
+例子:
 ``` /modmdo whitelist remove Player233 ```
+
+### list 
+显示所有在白名单中的玩家
 
 ## onlyCheckIdentifier
 默认关闭\
@@ -291,3 +294,12 @@ setDisplay即设置显示, setScale则是设置时间尺度\
 如果一个不是你期望加入的同名玩家获得了这个白名单\
 你需要自行检查\
 然后使用 ``` /modmdo whitelist remove PlayerName ``` 来清除这个白名单
+
+## remove 
+删除玩家的临时白名单记录
+
+例子:
+``` /temporary whitelist remove Player233 ```
+
+## list 
+显示所有在临时白名单中的玩家
