@@ -150,9 +150,6 @@ remove a whitelist record of player
 example:
 ``` /modmdo whitelist remove Player233 ```
 
-example:
-``` /modmdo whitelist remove Player233 ```
-
 ### list 
 show all players in whitelist
 
