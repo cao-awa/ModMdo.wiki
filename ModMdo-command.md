@@ -169,10 +169,9 @@ example:
 
 ## compatibleOnlineMode
 default enable\
+need enable modmdo whitelist to use this command
 
 > ModMdo consider this is not cheat or hyper Vanilla category
-
-need enable modmdo whitelist to use this command
 
 when enable, player can join without ModMdo when using ModMdo whitelist\
 but player must have minecraft account\
