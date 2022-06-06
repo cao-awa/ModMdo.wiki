@@ -11,12 +11,6 @@ contact to "草":
 use Tencent QQ: 1501917367
 or mail: 1501917367@qq.com
 
-## agreement
-"草" requirements ModMdo use the MCH agreement, extend the agreement from MCH, ModMdo modify and sign in project
-
-about pay for, is continue the MCH agreement, never pay for use ModMdo\
-but ModMdo will open sponsorship in the future, if this project is acknowledges by peoples
-
 ## notes
 ModMdo are experimental now, it not stable\
 if you want to try use\
